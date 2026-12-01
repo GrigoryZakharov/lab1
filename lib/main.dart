@@ -17,7 +17,7 @@ class MyApp extends StatelessWidget {
       ),
       home: Scaffold(
         appBar: AppBar(
-          title: const Text('Захаров Григорий Павлович, Моаисбд-31'), // <-- ОБЯЗАТЕЛЬНО ЗАМЕНИ!
+          title: const Text('Захаров Григорий Павлович, Моаисбд-31'),
           backgroundColor: Colors.blue,
           foregroundColor: Colors.white,
         ),
